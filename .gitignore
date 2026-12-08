@@ -27,7 +27,6 @@ cmake-build-docker/
 .DS_Store
 Thumbs.db
 
-
 # Secrets and local credentials
 .env
 .env.*
