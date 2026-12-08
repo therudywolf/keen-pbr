@@ -1,9 +1,7 @@
 # 🐺 keen-pbr — Forest-PBR Edition
 
 [![License: GPL v3](https://img.shields.io/badge/license-GPL--3.0-22c55e.svg)](https://www.gnu.org/licenses/gpl-3.0)
-[![Edition](https://img.shields.io/badge/edition-Forest--PBR-67f0ff)](#)
 [![keen-pbr core](https://img.shields.io/badge/keen--pbr_core-3.0.3-6b7280)](https://github.com/maksimkurb/keen-pbr)
-[![target](https://img.shields.io/badge/target-Keenetic_MT7621-8b5cf6)](#)
 
 **English** · [Русский](#-русский)
 

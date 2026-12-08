@@ -187,7 +187,7 @@ TEST_CASE("changed_kpbr_set_names: changing a selector flushes the rule's lists"
             "iot":{"ip_cidrs":["3.0.0.0/9"]}
         },
         "route":{"rules":[
-            {"list":["youtube"],"outbound":"vpn","src_addr":"10.77.77.0/24"},
+            {"list":["youtube"],"outbound":"vpn","src_addr":"198.51.100.0/24"},
             {"list":["iot"],"outbound":"direct"}
         ]}
     })");

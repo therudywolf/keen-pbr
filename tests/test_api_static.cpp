@@ -254,21 +254,21 @@ TEST_CASE("API origin check accepts same-origin, allowlisted and Origin-less req
     const std::vector<std::string> allowed{"http://192.168.1.10:5173"};
     bool cross = true;
 
-    CHECK(api_request_origin_allowed("", "10.77.77.1:12121", none, cross));
+    CHECK(api_request_origin_allowed("", "192.0.2.1:12121", none, cross));
     CHECK_FALSE(cross);
-    CHECK(api_request_origin_allowed("http://10.77.77.1:12121", "10.77.77.1:12121", none, cross));
-    CHECK(api_request_origin_allowed("https://10.77.77.1:12121", "10.77.77.1:12121", none, cross));
+    CHECK(api_request_origin_allowed("http://192.0.2.1:12121", "192.0.2.1:12121", none, cross));
+    CHECK(api_request_origin_allowed("https://192.0.2.1:12121", "192.0.2.1:12121", none, cross));
     CHECK(api_request_origin_allowed("http://My.Router:12121", "my.router:12121", none, cross));
     CHECK_FALSE(cross);
 
-    CHECK_FALSE(api_request_origin_allowed("http://evil.example", "10.77.77.1:12121", none, cross));
-    CHECK_FALSE(api_request_origin_allowed("null", "10.77.77.1:12121", none, cross));
-    CHECK_FALSE(api_request_origin_allowed("http://10.77.77.1", "10.77.77.1:12121", none, cross));
-    CHECK_FALSE(api_request_origin_allowed("http://10.77.77.1:12121", "", none, cross));
+    CHECK_FALSE(api_request_origin_allowed("http://evil.example", "192.0.2.1:12121", none, cross));
+    CHECK_FALSE(api_request_origin_allowed("null", "192.0.2.1:12121", none, cross));
+    CHECK_FALSE(api_request_origin_allowed("http://192.0.2.1", "192.0.2.1:12121", none, cross));
+    CHECK_FALSE(api_request_origin_allowed("http://192.0.2.1:12121", "", none, cross));
 
-    CHECK(api_request_origin_allowed("http://192.168.1.10:5173", "10.77.77.1:12121", allowed, cross));
+    CHECK(api_request_origin_allowed("http://192.168.1.10:5173", "192.0.2.1:12121", allowed, cross));
     CHECK(cross);
-    CHECK_FALSE(api_request_origin_allowed("http://192.168.1.10:5174", "10.77.77.1:12121", allowed, cross));
+    CHECK_FALSE(api_request_origin_allowed("http://192.168.1.10:5174", "192.0.2.1:12121", allowed, cross));
 }
 
 TEST_CASE("API server rejects cross-origin requests and enforces the body limit") {

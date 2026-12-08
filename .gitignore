@@ -15,6 +15,7 @@ _deps/
 .clangd
 /**/__pycache__
 cmake-build-*/
+cmake-build-docker/
 .cache/
 
 # IDE / editor (personal config — files already tracked from upstream are
@@ -26,8 +27,18 @@ cmake-build-*/
 .DS_Store
 Thumbs.db
 
-# Private working docs (per-install audits, host snapshots, scratch)
-docs/lists-audit.md
-.claude/user-config-snapshot.json
-.claude/*-snapshot.json
-cmake-build-docker/
+# Secrets and local credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.session
+*.session-journal
+*.jks
+*.keystore
+*.ovpn
+wg*.conf
+google-services.json
